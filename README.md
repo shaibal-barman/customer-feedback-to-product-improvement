@@ -1,6 +1,6 @@
 # Customer Feedback to Product Improvement
 
-At GuardVision, recurring customer cases often showed where the product, service, or process was falling short. I worked with Product, Engineering, QA, and Operations to understand what was actually happening, decide what needed to change, test the improvement, and check whether the result worked in real customer scenarios.
+Some of the most useful improvements I worked on started with problems customers kept running into. I would review the cases, understand what was actually happening, bring in the right teams, and stay involved through testing and follow-up to see whether the change worked in practice.
 
 ## How the work moved
 
