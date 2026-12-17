@@ -17,17 +17,17 @@ The important part for me was not treating every customer complaint as a feature
 
 ## One real example
 
-### Person and vehicle detection
+### AI surveillance service delivery
 
-Customers were experiencing unreliable person and vehicle detection in real operating conditions. I worked with QA and AI engineers using real customer scenarios to clarify where detection was failing, retest changes, and check improvements against the same kinds of cases.
+Recurring customer cases highlighted problems with person and vehicle detection in real operating environments. I brought customer context to QA and AI Engineering, helped clarify the expected outcome, and stayed involved through retesting and follow-up.
 
-That work contributed to detection accuracy improving from roughly **40% to 90% over about six months**.
+An internal KPI tracking overall AI-surveillance service and product delivery rose from roughly **40% to 90% over about six months**. This was an overall service/product-delivery measure, not a standalone person- or vehicle-detection accuracy score. The improvement was cross-functional.
 
-[See the detection accuracy example →](examples/detection-accuracy-improvement.md)
+[See the service delivery example →](examples/ai-surveillance-service-delivery-improvement.md)
 
 ## Service and operations also mattered
 
-Customer feedback did not only influence the product. Repeated service issues also showed where ownership and escalation needed to be clearer. I helped build client-specific SOPs and escalation workflows that reduced resolution time by approximately **30%**.
+Customer feedback did not only influence the product. Repeated service issues also showed where ownership and escalation needed to be clearer. I helped build client-specific SOPs and escalation workflows to make issue handling more consistent.
 
 ## What I checked before calling an improvement complete
 
